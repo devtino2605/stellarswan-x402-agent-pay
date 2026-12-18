@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.env
+*.secret
+wallets*.json
+credentials*.json
+contracts/**/target/
+node_modules/
+.wrangler/

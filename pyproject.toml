@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stellarswan-x402"
+version = "0.1.0"
+description = "Autonomous AI Agent x402 Escrow & Verifiable Output-Commitment Protocol on Stellar (Soroban + Horizon L1)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "devtino2605" }]
+dependencies = [
+    "stellar-sdk>=11.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+stellarswan-x402 = "stellarswan_x402.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["stellarswan_x402*"]
